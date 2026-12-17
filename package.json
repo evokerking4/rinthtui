@@ -14,7 +14,8 @@
   "dependencies": {
     "@opentui/core": "^0.9.17",
     "@opentui/react": "^0.9.17",
-    "react": "^19.3.1"
+    "react": "^19.3.1",
+    "typerinth": "^1.4.0"
   },
   "engines": {
     "bun": ">=1.3.14"
