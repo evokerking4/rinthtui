@@ -8,6 +8,7 @@
         "@opentui/core": "^0.9.18",
         "@opentui/keymap": "^0.9.18",
         "@opentui/react": "^0.9.18",
+        "node-cache": "^5.1.2",
         "react": "^19.3.1",
         "typerinth": "^1.4.0",
       },
