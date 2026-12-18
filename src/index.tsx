@@ -3,6 +3,22 @@ import { createRoot } from "@opentui/react";
 
 import { Modrinth } from "typerinth";
 
+import { createDefaultOpenTuiKeymap } from "@opentui/keymap/opentui"
+
+const renderer = await createCliRenderer()
+const keymap = createDefaultOpenTuiKeymap(renderer)
+
+keymap.registerLayer({
+  commands: [
+    {
+      name: "app.quit",
+      run() {
+        renderer.destroy()
+      }
+    }
+  ]
+})
+
 const name: String = "RinthTui"
 
 const modrrinth = new Modrinth({
@@ -22,5 +38,4 @@ function App() {
   );
 }
 
-const renderer = await createCliRenderer();
 createRoot(renderer).render(<App />);

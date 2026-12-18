@@ -5,15 +5,17 @@
   "private": true,
   "scripts": {
     "dev": "bun run --watch src/index.tsx",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build": "bun"
   },
   "devDependencies": {
     "@types/bun": "1.4.4",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@opentui/core": "^0.9.17",
-    "@opentui/react": "^0.9.17",
+    "@opentui/core": "^0.9.18",
+    "@opentui/keymap": "^0.9.18",
+    "@opentui/react": "^0.9.18",
     "react": "^19.3.1",
     "typerinth": "^1.4.0"
   },
